@@ -1,0 +1,31 @@
+{
+  "name": "mot-xac-ba-hon",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server/index.ts",
+    "build": "tsc && vite build client",
+    "test": "tsx server/check.ts && node qa.mjs"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.180.0",
+    "@types/ws": "^8.18.2",
+    "playwright": "^1.66.0",
+    "pngjs": "^7.0.0",
+    "prettier": "^3.10.3",
+    "three": "^0.180.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "^0.35.6"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "chair": {
+    "path": "/models/props/chair.glb",
+    "targetSize": 0.95,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "heavy"
+  },
+  "pan": {
+    "path": "/models/props/pan.glb",
+    "targetSize": 0.84,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "heavy"
+  },
+  "pillar": {
+    "path": "/models/props/pillar.glb",
+    "targetSize": 0.84,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "heavy"
+  },
+  "vase": {
+    "path": "/models/props/vase.glb",
+    "targetSize": 0.75,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "breakable"
+  },
+  "plant": {
+    "path": "/models/props/plant.glb",
+    "targetSize": 0.95,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "breakable"
+  },
+  "chili": {
+    "path": "/models/props/chili.glb",
+    "targetSize": 0.6,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "breakable"
+  },
+  "water": {
+    "path": "/models/props/water.glb",
+    "targetSize": 0.75,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "supply"
+  },
+  "bread": {
+    "path": "/models/props/bread.glb",
+    "targetSize": 0.85,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "supply"
+  },
+  "helmet": {
+    "path": "/models/masks/helmet.glb",
+    "targetSize": 1,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "mask"
+  },
+  "carton": {
+    "path": "/models/masks/carton.glb",
+    "targetSize": 1,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "mask"
+  },
+  "blue": {
+    "path": "/models/masks/blue.glb",
+    "targetSize": 1,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "mask"
+  },
+  "red": {
+    "path": "/models/masks/red.glb",
+    "targetSize": 1,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "mask"
+  },
+  "hand": {
+    "path": "/models/limbs/hand.glb",
+    "targetSize": 0.55,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "decor"
+  },
+  "foot": {
+    "path": "/models/limbs/foot.glb",
+    "targetSize": 0.62,
+    "pivot": "center",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "decor"
+  },
+  "arch": {
+    "path": "/models/arena/arch.glb",
+    "targetSize": 5,
+    "pivot": "bottom",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "decor"
+  },
+  "character_default": {
+    "path": "/models/characters/human.glb",
+    "targetSize": 1.78,
+    "pivot": "bottom",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "character"
+  },
+  "character_blue": {
+    "path": "/models/characters/blue.glb",
+    "targetSize": 1.75,
+    "pivot": "bottom",
+    "rotationOffset": [
+      0,
+      0,
+      0
+    ],
+    "type": "character"
+  },
+  "character_red": {
+    "path": "/models/characters/red.glb",
+    "targetSize": 1.75,
+    "pivot": "bottom",
+    "rotationOffset": [
+      0,
+      3.141592653589793,
+      0
+    ],
+    "type": "character"
+  }
+}

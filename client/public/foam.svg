@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="gel" x2=".15" y2="1"><stop stop-color="#fafffc"/><stop offset=".48" stop-color="#e1fff4"/><stop offset="1" stop-color="#79e9c6"/></linearGradient>
+ <radialGradient id="bubble" cx=".38" cy=".3" r=".74"><stop stop-color="white"/><stop offset=".6" stop-color="#c7ffed"/><stop offset=".9" stop-color="#93e9d1"/><stop offset="1" stop-color="#f6fffe"/></radialGradient>
+ <g id="b"><circle r="32" fill="url(#bubble)" stroke="#faffff" stroke-width="2"/><ellipse cx="-10" cy="-13" rx="11" ry="6" transform="rotate(-25)" fill="white"/></g>
+ <g id="cluster"><use href="#b"/><use href="#b" transform="translate(35 17) scale(.55)"/><use href="#b" transform="translate(-21 32) scale(.36)"/><use href="#b" transform="translate(9 36) scale(.24)"/></g>
+</defs>
+<path fill="#87e9d4" opacity=".76" d="M0 0H1440V244Q1398 209 1380 345C1368 529 1262 397 1235 548S1132 672 1064 541Q1018 488 986 626C960 775 830 597 799 728Q749 855 610 685C558 574 449 884 387 675S247 624 228 442Q175 298 143 478T58 421L0 386Z"/>
+<path fill="url(#gel)" stroke="#c2fff1" stroke-width="8" d="M-10 -10H1450V188C1293 119 1393 381 1240 345S1239 617 1141 586C1099 566 1177 401 1060 441S993 639 913 629C814 617 938 865 856 856C793 841 905 539 774 632C707 686 686 584 631 639C553 718 595 786 539 771C501 761 541 597 475 602C333 693 429 403 305 511C251 571 266 722 217 697C157 674 286 353 150 354C61 354 111 183 -10 272Z"/>
+<path fill="#ffffff" opacity=".63" d="M245 178Q436 254 546 211T816 242Q948 173 1118 284C1220 375 992 299 966 437S872 549 765 535S718 623 594 558S477 552 430 421Q410 287 245 178"/>
+<g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".84"><path d="M198 357Q256 404 221 566M519 605Q544 624 533 705M839 642Q868 679 844 806M1116 455Q1158 471 1146 540M333 296Q439 238 477 287"/></g>
+<use href="#cluster" x="320" y="410"/><use href="#cluster" x="887" y="535"/><use href="#cluster" x="718" y="477" transform="rotate(20 718 477)"/><use href="#cluster" x="1138" y="250"/><use href="#b" x="523" y="522"/><use href="#b" x="1037" y="365"/>
+<g transform="scale(.56)"><use href="#cluster" x="731" y="861"/><use href="#cluster" x="1670" y="660"/><use href="#cluster" x="1120" y="715"/><use href="#cluster" x="1320" y="988"/><use href="#cluster" x="192" y="502"/><use href="#b" x="2135" y="838"/><use href="#b" x="1015" y="1090"/></g>
+</svg>

@@ -1,0 +1,14 @@
+import { defineConfig } from "vite";
+export default defineConfig({
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.endsWith("/three.core.js")) return "three-core";
+          if (id.endsWith("/three.module.js")) return "three-webgl";
+          if (id.includes("/three/examples/")) return "three-assets";
+        },
+      },
+    },
+  },
+});
